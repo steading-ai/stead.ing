@@ -174,7 +174,7 @@ url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
 
 [[tools."npm:markdownlint-cli"]]
 version = "0.50.1"
-aube = { path = ".mise/locks/npm-markdownlint-cli/0.50.1", digest = "sha256:a13a21cd99c0f48859d45071e9510011853c0d962ba29cebec99c758548d9962" }
+aube = { path = ".mise/locks/npm-markdownlint-cli/0.50.1", digest = "sha256:231e0b394e0f4e51bf1339656e3d70a352211630760c6f2d00c9fc2517b4feda" }
 backend = "npm:markdownlint-cli"
 specifiers = ["0.50.1"]
 
