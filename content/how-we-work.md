@@ -9,47 +9,52 @@ How decisions get made, and how your idea becomes a Steading project. It's short
 
 ## Who decides
 
-Ivy started Steading and has the final say. She loves hearing ideas, loves it when people get excited, and wants to build things with them.
+Steading is early-stage, and deliberately a little anarchic.
 
-- **Decisions are made in the open.** Big ones are written up as decision records: what was decided, what else was considered, and why. Anyone can write one, and anyone can argue with one.
-- **Decisions are fast.** A proposal gets a yes, a no, or a "not yet", with reasons, in public. Nobody waits months to hear.
-- **Each project's maintainers run their project.** Day to day, the people who build a project decide how it works. Ivy steps in on what a project is for, how it fits with the others, and [staying open for good](open-for-good.md).
+- **A light BDFL.** The project's founder acts as benevolent dictator to some degree. Steading holds strong opinions about software architecture, and doesn't compromise the integrity of the stack for the sake of consensus.
+- **Soft power.** Steading would rather show why an architectural decision is right than enforce it.
+- **No owners.** Work has no assigned owners. Any maintainer in the [steading-ai](https://github.com/steading-ai) organization can merge, and review is lightweight.
+- **Decisions are made in the open.** The [wiki](https://github.com/steading-ai/wiki) records what each conversation about Steading's direction settled, what was passed over and why, and what stayed open.
 - **Disagreeing is fine, and so is forking.** Everything is ISC licensed and contributors keep their copyright. If we can't agree, take it and build your version. No hard feelings.
+
+The wiki's [governance](https://github.com/steading-ai/wiki/blob/main/pages/governance.md) and [contributing](https://github.com/steading-ai/wiki/blob/main/pages/contributing.md) pages say the rest.
 
 ## How a project joins Steading
 
+You don't need anyone's permission to build your idea, or to replace a piece of the stack with something you think is better, and you don't need to share anyone's opinions to benefit from the work. Earn adoption, not allegiance.
+
 ### 1. Say hi
 
-Tell us what you're building, in an issue: what it does in one line, who it's for, and what it isn't. Half-formed is fine.
+Before spending tokens on it, tell us what you're building, in an issue or on [Discord](https://discord.gg/BjCu2vHgX4): what it does in one line, who it's for, and what it isn't. Half-formed is fine.
 
-### 2. Build it, under your own name
+### 2. Build it in the open
 
-Build in your own repository. Show your work as you go, and ask for opinions whenever you want them.
+A concept can start under your own account, and move to `steading-ai` to be shared. Show your work as you go, and ask for opinions whenever you want them.
 
 ### 3. Meet the bar
 
-A Steading project:
+A Steading project holds to Steading's [principles](https://github.com/steading-ai/wiki/blob/main/pages/principles.md) and is built on its [tech stack](https://github.com/steading-ai/wiki/blob/main/pages/tech-stack.md). In short, it:
 
 - does one job, and says what it isn't
 - is useful on its own, with none of the other projects installed
 - has an open interface someone could build a replacement for
 - works with at least one other project
-- is ISC licensed, with contributions signed off
+- is ISC licensed
 - has docs a person can follow, and an `llms.txt` an agent can
 - stays open for good: no gatekeeping, no relicensing
 
 ### 4. Get an answer
 
-Ivy says yes, no, or not yet, with reasons, in public.
+A yes, a no, or a "not yet", with reasons, in public.
 
 ### 5. Move in
 
 When the answer is yes:
 
-- the repository moves to the `steading-ai` organization, and you stay its maintainer
+- the repository moves to the `steading-ai` organization, if it isn't there already, and you're one of its maintainers
 - it gets a name, picked together, and its own `<name>.stead.ing`
-- it gets a place on the product map, its own color, and a "built by" credit with your name
-- it shows up in the console, on this site, and in `llms.txt`
+- it gets a place on the product map, and its own color
+- it shows up on this site, and in `llms.txt`
 
 ### Not yet, or no?
 

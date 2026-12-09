@@ -4,12 +4,13 @@
  * every site, and each `llms.txt` read from here, so a project is described once.
  */
 
-export type Status = "running" | "early" | "design";
+export type Status = "running" | "early" | "design" | "dormant";
 
 export const STATUS_LABEL: Record<Status, string> = {
   running: "Running daily",
   early: "Early",
   design: "In design",
+  dormant: "Dormant",
 };
 
 export const GLYPHS = [
@@ -89,9 +90,10 @@ export const PROJECTS: readonly Project[] = [
     job: "Ties it all together",
     pain: "I can't see what my agents did overnight, or what it cost.",
     blurb: "Shows what every project is doing and what needs a person, on a phone as well as a desk.",
-    status: "running",
+    status: "dormant",
     color: { dark: "#E8743B", light: "#B84A16" },
     glyph: "console",
+    repo: "https://github.com/steading-ai/console",
   },
   {
     id: "skift",
@@ -148,8 +150,8 @@ export const PROJECTS: readonly Project[] = [
   {
     id: "almanac",
     name: "almanac",
-    kind: "Dependency repair",
-    what: "Automatic repair for broken dependency updates",
+    kind: "Event watcher",
+    what: "Watches the world and files what is eventful as work",
     group: "maintain",
     job: "Keeps things maintained",
     pain: "Dependency updates pile up faster than I merge them.",
@@ -166,7 +168,7 @@ export const PROJECTS: readonly Project[] = [
         "Only checks written as plain code let a patch through.",
         "It never merges. It pushes the fix to the pull request.",
       ],
-      today: "Repairs Renovate pull requests on its author's repositories. Filing work in skift is planned.",
+      today: "Repairs Renovate pull requests, and can file what it finds in skift. Its first version, in Rust, does its own repairs. It is to be rewritten in Go, handing agent work to skift and the other projects.",
     },
     site: "https://almanac.stead.ing/",
     repo: "https://github.com/steading-ai/almanac",
@@ -175,12 +177,12 @@ export const PROJECTS: readonly Project[] = [
     id: "thicket",
     name: "thicket",
     kind: "Agent fleet",
-    what: "Agents you reach from Slack or a phone call",
+    what: "Agents that delegate to each other, reached from Slack or a phone call",
     group: "reach",
     job: "Agents you can talk to",
     pain: "I want to hand an idea to an agent from my phone.",
     blurb: "Agents on the systems you run, reachable from Slack or a phone call.",
-    status: "early",
+    status: "dormant",
     color: { dark: "#B9A2EC", light: "#6A4BB0" },
     glyph: "thicket",
     tour: {
@@ -191,7 +193,7 @@ export const PROJECTS: readonly Project[] = [
         "Agents that read untrusted text can't reach agents that hold root.",
         "Talk an idea through, and the agent files it in skift.",
       ],
-      today: "One operator runs it, with four agents on a home server. There is no installer yet.",
+      today: "Built, and not under active development. The need it serves remains. There is no installer.",
     },
     site: "https://thicket.stead.ing/",
     repo: "https://github.com/steading-ai/thicket",
