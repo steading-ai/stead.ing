@@ -5,7 +5,7 @@ node = "26.14.0"
 pnpm = "12.26.0"
 hk = "2.15.0"
 pkl = "0.33.1"
-jactionlint = "2.7.0"
+jactionlint = "2.7.1"
 jq = "1.8.2"
 "npm:markdownlint-cli" = "0.50.1"
 # jactionlint runs it over each workflow's scripts.
