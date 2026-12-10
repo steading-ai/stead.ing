@@ -1,7 +1,7 @@
 # Tools for building and checking the sites. The site action (action.yml)
 # installs only node and pnpm from this file; the rest serve hk.pkl.
 [tools]
-node = "26.14.0"
+node = "26.15.0"
 pnpm = "12.27.0"
 hk = "2.15.0"
 pkl = "0.33.1"
