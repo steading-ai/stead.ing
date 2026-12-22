@@ -1,6 +1,6 @@
-amends "package://github.com/jdx/hk/releases/download/v2.12.0/hk@2.12.0#/Config.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Config.pkl"
 
-import "package://github.com/jdx/hk/releases/download/v2.12.0/hk@2.12.0#/Builtins.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.18.0/hk@2.18.0#/Builtins.pkl"
 
 // Written by tools; regenerate them instead of reformatting.
 local generated = List("mise.lock", ".mise/locks/**", "pnpm-lock.yaml")
@@ -19,7 +19,7 @@ local linters = new Mapping<String, Step | Group> {
   ["pkl"] = Builtins.pkl
   ["pkl-format"] = Builtins.pkl_format
   // action.yml is the site action that projects call, so it is linted with the workflows.
-  ["jactionlint"] = (Builtins.jactionlint) {
+  ["arbitre"] = (Builtins.arbitre) {
     glob = List(".github/workflows/*.yml", ".github/workflows/*.yaml", "action.yml")
   }
 
